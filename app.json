@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "SMTT-frontend",
-    "slug": "SMTT-frontend",
+    "slug": "smtt-sasnlad8tgihg6t8k9ebl",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -17,7 +17,8 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.kimmie_08.smttsasnlad8tgihg6t8k9ebl"
     },
     "web": {
       "output": "static",
@@ -37,6 +38,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "e43da0fb-196a-4e23-8817-789d1c71e789"
+      }
+    },
+    "owner": "kimmie_08"
   }
 }
