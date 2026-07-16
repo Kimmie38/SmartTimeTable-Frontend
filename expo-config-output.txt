@@ -1,0 +1,15 @@
+PluginError: Unable to resolve a valid config plugin for expo-image.
+• No "app.plugin.js" file found in expo-image: config plugins are typically exported from an "app.plugin.js" file in the package root.
+• main export of expo-image does not appear to be a config plugin: the following error was thrown when importing /home/kimmie/Downloads/SmartTimeTable-frontend/SMTT-frontend/node_modules/.pnpm/expo-image@3.0.11_expo@54.0.36_react-native-web@0.21.2_react-dom@19.1.0_react@19.1.0__r_94e623cc92bf07c12c768aa96e975a27/node_modules/expo-image/src/index.ts: Cannot find module '/home/kimmie/Downloads/SmartTimeTable-frontend/SMTT-frontend/node_modules/.pnpm/expo-image@3.0.11_expo@54.0.36_react-native-web@0.21.2_react-dom@19.1.0_react@19.1.0__r_94e623cc92bf07c12c768aa96e975a27/node_modules/expo-image/src/Image.types' imported from /home/kimmie/Downloads/SmartTimeTable-frontend/SMTT-frontend/node_modules/.pnpm/expo-image@3.0.11_expo@54.0.36_react-native-web@0.21.2_react-dom@19.1.0_react@19.1.0__r_94e623cc92bf07c12c768aa96e975a27/node_modules/expo-image/src/index.ts ERR_MODULE_NOT_FOUND
+Verify that expo-image includes a config plugin. If it does not, then remove the entry from plugins in your app config file. Learn more: https://docs.expo.dev/guides/config-plugins/
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/home/kimmie/Downloads/SmartTimeTable-frontend/SMTT-frontend/node_modules/.pnpm/expo-image@3.0.11_expo@54.0.36_react-native-web@0.21.2_react-dom@19.1.0_react@19.1.0__r_94e623cc92bf07c12c768aa96e975a27/node_modules/expo-image/src/Image.types' imported from /home/kimmie/Downloads/SmartTimeTable-frontend/SMTT-frontend/node_modules/.pnpm/expo-image@3.0.11_expo@54.0.36_react-native-web@0.21.2_react-dom@19.1.0_react@19.1.0__r_94e623cc92bf07c12c768aa96e975a27/node_modules/expo-image/src/index.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:283:11)
+    at moduleResolve (node:internal/modules/esm/resolve:952:10)
+    at defaultResolve (node:internal/modules/esm/resolve:1188:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:708:12)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:657:25)
+    at ModuleLoader.getModuleJobForRequire (node:internal/modules/esm/loader:413:53)
+    at new ModuleJobSync (node:internal/modules/esm/module_job:375:34)
+    at ModuleLoader.importSyncForRequire (node:internal/modules/esm/loader:386:11)
+    at loadESMFromCJS (node:internal/modules/cjs/loader:1363:24)
+    at Module._compile (node:internal/modules/cjs/loader:1503:5)

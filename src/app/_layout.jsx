@@ -11,6 +11,7 @@ import {
   SpaceGrotesk_700Bold,
 } from "@expo-google-fonts/space-grotesk";
 import { View, ActivityIndicator } from "react-native";
+import { SafeAreaProvider } from "react-native-safe-area-context";
 import { AppStoreProvider } from "@/utils/appStore";
 import { colors } from "@/utils/theme";
 
@@ -20,12 +21,14 @@ const queryClient = new QueryClient({
   defaultOptions: {
     queries: {
       staleTime: 1000 * 60 * 5, // 5 minutes
-      cacheTime: 1000 * 60 * 30, // 30 minutes
+      gcTime: 1000 * 60 * 30, // 30 minutes
       retry: 1,
       refetchOnWindowFocus: false,
     },
   },
 });
+
+export { ErrorBoundary } from "expo-router";
 
 export default function RootLayout() {
   const [fontsLoaded] = useFonts({
@@ -59,17 +62,19 @@ export default function RootLayout() {
   return (
     <QueryClientProvider client={queryClient}>
       <AppStoreProvider>
-        <GestureHandlerRootView style={{ flex: 1 }}>
-          <Stack screenOptions={{ headerShown: false }} initialRouteName="index">
-            <Stack.Screen name="index" />
-            <Stack.Screen name="(auth)" options={{ animation: "fade" }} />
-            <Stack.Screen name="(tabs)" options={{ animation: "fade" }} />
-            <Stack.Screen
-              name="admin"
-              options={{ animation: "slide_from_right" }}
-            />
-          </Stack>
-        </GestureHandlerRootView>
+        <SafeAreaProvider>
+          <GestureHandlerRootView style={{ flex: 1 }}>
+            <Stack screenOptions={{ headerShown: false }} initialRouteName="index">
+              <Stack.Screen name="index" />
+              <Stack.Screen name="(auth)" options={{ animation: "fade" }} />
+              <Stack.Screen name="(tabs)" options={{ animation: "fade" }} />
+              <Stack.Screen
+                name="admin"
+                options={{ animation: "slide_from_right" }}
+              />
+            </Stack>
+          </GestureHandlerRootView>
+        </SafeAreaProvider>
       </AppStoreProvider>
     </QueryClientProvider>
   );
